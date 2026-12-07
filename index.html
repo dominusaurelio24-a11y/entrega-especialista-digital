@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Especialista de Entrega — demo</title>
+<meta name="description" content="Demo bilingüe del Especialista de Entrega: onboarding, hitos, QA, cierre y testimonio para el cliente que ya compró. Datos ficticios.">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="badge" id="demo-badge">Demo con datos ficticios</span>
+    <h1 id="business-name">Academia Focus English</h1>
+    <p class="tagline" id="tagline"></p>
+    <p id="package-line" class="tagline"></p>
+    <div class="toolbar">
+      <button type="button" id="lang-toggle" class="secondary">EN / ES</button>
+      <button type="button" id="business-toggle" class="secondary"></button>
+      <a href="dashboard.html"><button type="button" class="secondary" id="panel-link"></button></a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="grid">
+    <section class="card" aria-labelledby="chat-h">
+      <h2 id="chat-h"></h2>
+      <div id="chat-log" aria-live="polite"></div>
+      <div class="chat-row">
+        <input id="chat-input" type="text" autocomplete="off">
+        <button type="button" id="chat-send"></button>
+      </div>
+      <p class="muted" id="whatsapp-note"></p>
+    </section>
+    <section class="card" aria-labelledby="onb-h">
+      <h2 id="onb-h">Onboarding</h2>
+      <form class="onboarding" id="onboarding-form">
+        <input id="f-name" required>
+        <input id="f-goal" required>
+        <input id="f-availability" required>
+        <select id="f-channel">
+          <option value="chat">Chat</option>
+          <option value="email">Email</option>
+          <option value="whatsapp-demo">WhatsApp (demo)</option>
+        </select>
+        <button type="submit" id="start-btn"></button>
+      </form>
+      <p class="muted" id="onboarding-result"></p>
+    </section>
+  </div>
+  <section class="card" aria-labelledby="check-h">
+    <h2 id="check-h"></h2>
+    <p><span id="progress-label"></span>: <b id="progress-value">0%</b></p>
+    <div class="progress" aria-hidden="true"><div id="progress-bar" style="width:0%"></div></div>
+    <ul class="checklist" id="checklist"></ul>
+    <div id="closure-box"></div>
+  </section>
+</main>
+<footer class="wrap">
+  <p id="price-note"></p>
+  <p>Especialista de Entrega (#3) · patrón Aura · demo sin pagos reales ni envíos reales.</p>
+</footer>
+<script src="js/catalog.js"></script>
+<script src="js/catalog-clinica.js"></script>
+<script src="js/templates.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/delivery.js"></script>
+<script src="js/agent.js"></script>
+<script src="js/chat.js"></script>
+</body>
+</html>
