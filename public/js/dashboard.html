@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel del operador — Especialista de Entrega (demo)</title>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="badge">Demo con datos ficticios</span>
+    <h1 id="panel-title">Panel del operador</h1>
+    <p class="tagline">Entregas en curso, hitos pendientes, QA pendiente, cierres y testimonios registrados.</p>
+    <div class="toolbar">
+      <button type="button" id="lang-toggle" class="secondary">EN / ES</button>
+      <a href="index.html"><button type="button" class="secondary">← Chat de entrega</button></a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card"><div class="stats" id="stats"></div></section>
+  <section class="card">
+    <h2 id="deliveries-h">Entregas</h2>
+    <table>
+      <thead><tr><th>Cliente (demo)</th><th>Negocio</th><th>Avance</th><th>Siguiente hito</th><th>Estado</th></tr></thead>
+      <tbody id="deliveries-body"></tbody>
+    </table>
+  </section>
+  <section class="card">
+    <h2>Plantillas EN/ES</h2>
+    <ul id="templates-list"></ul>
+    <p class="muted">WhatsApp simulado (demo): no se envía nada real.</p>
+  </section>
+</main>
+<footer class="wrap"><p>Precio del Especialista de Entrega: a confirmar por David. Paquetes de la demo: demo price.</p></footer>
+<script src="js/catalog.js"></script>
+<script src="js/catalog-clinica.js"></script>
+<script src="js/templates.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/delivery.js"></script>
+<script src="js/agent.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
